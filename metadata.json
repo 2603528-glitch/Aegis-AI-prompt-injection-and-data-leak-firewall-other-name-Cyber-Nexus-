@@ -1,0 +1,6 @@
+{
+  "name": "CyberNexus",
+  "description": "Professional Blue Team cybersecurity operations platform featuring threat monitoring, risk register, file security inspection, endpoint control, hash analysis, digital forensics, and SOC analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
